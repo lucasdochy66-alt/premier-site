@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucas — Développeur Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <span class="logo">lucas.dev</span>
+      <a href="#contact" class="btn-small">Me contacter</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="badge">HTML • CSS • JavaScript</p>
+      <h1>Je crée des pages web simples, rapides et adaptées au mobile.</h1>
+      <p class="subtitle">
+        Idéal pour présenter un projet, une activité ou un service en ligne.
+      </p>
+      <a href="#projets" class="btn-primary">Voir ce que je fais</a>
+    </section>
+
+    <section id="projets" class="cards">
+      <article class="card">
+        <h2>Landing Page</h2>
+        <p>Une page unique claire pour présenter une offre et convertir les visiteurs.</p>
+      </article>
+      <article class="card">
+        <h2>Intégration Responsive</h2>
+        <p>Un affichage soigné sur ordinateur, tablette et smartphone.</p>
+      </article>
+      <article class="card">
+        <h2>Interactions JS</h2>
+        <p>Formulaires interactifs, menus, filtres et petits outils sur mesure.</p>
+      </article>
+    </section>
+
+    <section id="contact" class="contact-box">
+      <h2>Demander un aperçu ou un devis</h2>
+      <form id="contact-form">
+        <input type="text" id="nom" placeholder="Ton prénom ou nom" required />
+        <input type="email" id="email" placeholder="Ton adresse e-mail" required />
+        <button type="submit" class="btn-primary">Envoyer la demande</button>
+      </form>
+      <p id="confirmation" class="confirmation" hidden></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
