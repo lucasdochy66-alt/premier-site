@@ -1,3 +1,7 @@
+html {
+  scroll-behavior: smooth;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -26,11 +30,21 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 .logo {
   font-weight: 700;
   font-size: 1.1rem;
+  color: #f8fafc;
+  text-decoration: none;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .hero {
@@ -59,30 +73,69 @@ h1 {
   margin-bottom: 24px;
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
 .btn-primary,
-.btn-small {
+.btn-small,
+.btn-tarifs {
   display: inline-block;
-  background: #2563eb;
-  color: #fff;
   text-decoration: none;
   border: none;
   border-radius: 8px;
   cursor: pointer;
   font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.15s ease, color 0.2s ease;
 }
 
 .btn-primary {
+  background: #2563eb;
+  color: #fff;
   padding: 12px 22px;
 }
 
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.btn-tarifs {
+  background: #1e293b;
+  border: 1px solid #38bdf8;
+  color: #f8fafc;
+  padding: 11px 20px;
+}
+
+.btn-tarifs:hover {
+  background: #38bdf8;
+  color: #0f172a;
+  transform: translateY(-1px);
+}
+
 .btn-small {
+  background: #2563eb;
+  color: #fff;
   padding: 8px 14px;
   font-size: 0.9rem;
 }
 
-.btn-primary:hover,
 .btn-small:hover {
   background: #1d4ed8;
+}
+
+.btn-facebook {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #1877f2;
+  color: #ffffff;
+}
+
+.btn-facebook:hover {
+  background-color: #166fe5;
 }
 
 .cards {
@@ -117,7 +170,11 @@ h1 {
 }
 
 .contact-box h2 {
-  margin-bottom: 16px;
+  margin-bottom: 12px;
+}
+
+.contact-box .subtitle {
+  margin-bottom: 18px;
 }
 
 form {
