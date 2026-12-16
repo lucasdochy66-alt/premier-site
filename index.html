@@ -3,53 +3,67 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lucas — Développeur Web</title>
+  <title>Lucas — Développeur Web à Dormans</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="header">
-  <div class="container nav">
-    <a href="#" class="logo">lucas.dev</a>
-    <div class="nav-actions">
-      <a href="https://www.facebook.com/profile.php?id=61572158171917" target="_blank" rel="noopener noreferrer" class="btn-small btn-facebook" aria-label="Ma page Facebook">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
-        </svg>
-        Facebook
-      </a>
-      <a href="#contact" class="btn-small">Me contacter</a>
+    <div class="container nav">
+      <a href="#" class="logo">lucas.dev</a>
+      <div class="nav-actions">
+        <a href="https://www.facebook.com/profile.php?id=61572158171917" target="_blank" rel="noopener noreferrer" class="btn-small btn-facebook" aria-label="Ma page Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
+          </svg>
+          Facebook
+        </a>
+        <a href="#contact" class="btn-small">Me contacter</a>
+      </div>
     </div>
-  </div>
-</header>
+  </header>
 
   <main class="container">
     <section class="hero">
-      <p class="badge">HTML • CSS • JavaScript</p>
+      <p class="badge">HTML • CSS • JavaScript • Dormans</p>
       <h1>Je crée des pages web simples, rapides et adaptées au mobile.</h1>
       <p class="subtitle">
-        Idéal pour présenter un projet, une activité ou un service en ligne.
+        Sites vitrines et pages de présentation pour artisans, commerces et indépendants autour de Dormans.
       </p>
-      <a href="#projets" class="btn-primary">Voir ce que je fais</a>
+      <div class="hero-actions">
+        <a href="#projets" class="btn-primary">Voir ce que je fais</a>
+        <a href="#offres" class="btn-secondary">Voir les tarifs</a>
+      </div>
     </section>
 
     <section id="projets" class="cards">
       <article class="card">
         <h2>Landing Page</h2>
-        <p>Une page unique claire pour présenter une offre et convertir les visiteurs.</p>
+        <p>Une page unique claire pour présenter une activité, un service et convertir les visiteurs.</p>
       </article>
       <article class="card">
         <h2>Intégration Responsive</h2>
-        <p>Un affichage soigné sur ordinateur, tablette et smartphone.</p>
+        <p>Un affichage soigné et fluide sur ordinateur, tablette et smartphone.</p>
       </article>
       <article class="card">
-        <h2>mon premier site</h2>
-        <p>autoécolemd.fr site pour l'auto ecole de mon père fait en 1 semaine et demie
-        </p>
+        <h2>Auto-école MD</h2>
+        <p>Création du site vitrine autoecolemd.fr, livré clé en main en moins de deux semaines.</p>
+      </article>
+    </section>
+
+    <section id="offres" class="cards">
+      <article class="card">
+        <h2>Page vitrine — 100 €</h2>
+        <p>Une page complète, moderne et responsive pour présenter ton activité et tes coordonnées.</p>
+      </article>
+      <article class="card">
+        <h2>Site complet — 200 €</h2>
+        <p>Plusieurs sections ou pages dédiées, formulaire de contact et mise en ligne accompagnée.</p>
       </article>
     </section>
 
     <section id="contact" class="contact-box">
       <h2>Demander un aperçu ou un devis</h2>
+      <p class="subtitle">Basé à Dormans et alentours — réponse rapide sans engagement.</p>
       <form id="contact-form">
         <input type="text" id="nom" placeholder="Ton prénom ou nom" required />
         <input type="email" id="email" placeholder="Ton adresse e-mail" required />
