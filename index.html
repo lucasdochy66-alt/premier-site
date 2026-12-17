@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lucas — Développeur Web à Dormans</title>
+  <title>Lucas — Développeur Web à Dunkerque</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -24,10 +24,10 @@
 
   <main class="container">
     <section class="hero">
-      <p class="badge">HTML • CSS • JavaScript • Dormans</p>
+      <p class="badge">HTML • CSS • JavaScript • Dunkerque</p>
       <h1>Je crée des pages web simples, rapides et adaptées au mobile.</h1>
       <p class="subtitle">
-        Sites vitrines et pages de présentation pour artisans, commerces et indépendants autour de Dormans.
+        Sites vitrines et pages de présentation pour artisans, commerces et indépendants autour de Dunkerque.
       </p>
       <div class="hero-actions">
         <a href="#projets" class="btn-primary">Voir ce que je fais</a>
@@ -65,14 +65,108 @@
     <section id="contact" class="contact-box">
       <h2>Demander un aperçu ou un devis</h2>
       <p class="subtitle">Basé à Dormans et alentours — réponse rapide sans engagement.</p>
-      <form id="contact-form">
-        <input type="text" id="nom" placeholder="Ton prénom ou nom" required />
-        <input type="email" id="email" placeholder="Ton adresse e-mail" required />
+
+      <form id="contact-form" action="https://formspree.io/f/TON_ID" method="POST">
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="prenom" class="form-label">Prénom</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Ton prénom" required />
+          </div>
+          <div class="form-group">
+            <label for="nom" class="form-label">Nom</label>
+            <input type="text" id="nom" name="nom" placeholder="Ton nom" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" id="email" name="email" placeholder="Ton adresse e-mail" required />
+        </div>
+
+        <div class="form-group">
+          <label for="formule" class="form-label">Type de projet souhaité</label>
+          <select id="formule" name="formule" required>
+            <option value="" disabled selected>Choisis une option...</option>
+            <option value="Page vitrine (100 €)">Page vitrine — 100 €</option>
+            <option value="Site complet (200 €)">Site complet — 200 €</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message" class="form-label">Message (optionnel)</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Parle-moi brièvement de ton activité ou de ce que tu souhaites..."
+          ></textarea>
+        </div>
+
+        <div class="captcha-panel">
+          <div class="form-group captcha-box">
+            <label for="captcha-input" class="form-label">Vérification anti-robot</label>
+            <div class="captcha-top">
+              <canvas
+                id="captcha-canvas"
+                class="captcha-canvas"
+                width="220"
+                height="54"
+                aria-label="Code anti-robot à recopier"
+              ></canvas>
+              <button
+                type="button"
+                id="captcha-refresh"
+                class="captcha-refresh"
+                aria-label="Générer un nouveau code anti-robot"
+                title="Nouveau code"
+              >
+                ↻
+              </button>
+            </div>
+            <input
+              type="text"
+              id="captcha-input"
+              name="captcha"
+              placeholder="Entrez les caractères ci-dessus"
+              maxlength="6"
+              autocomplete="off"
+              required
+            />
+          </div>
+        </div>
+
         <button type="submit" class="btn-primary">Envoyer la demande</button>
       </form>
+
       <p id="confirmation" class="confirmation" hidden></p>
     </section>
   </main>
+
+  <div
+    id="success-modal"
+    class="modal-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-card">
+      <button
+        type="button"
+        id="modal-close"
+        class="modal-close"
+        aria-label="Fermer la fenêtre"
+      >
+        ✕
+      </button>
+      <div class="modal-icon" aria-hidden="true">✓</div>
+      <h2 id="modal-title">Merci de votre confiance !</h2>
+      <p id="modal-message" class="modal-text">
+        Votre demande a bien été envoyée. Je vous répondrai très rapidement.
+      </p>
+      <button type="button" id="modal-ok" class="btn-primary">Parfait, merci</button>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
